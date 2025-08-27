@@ -35,3 +35,34 @@ try:
 
 except requests.exceptions.RequestException as e:
     print(f"An error occurred: {e}")
+
+
+
+# =================OUTPUT=================
+{
+    "A": {
+        "X": [
+            {
+                "id": 1, "name": "Alice", 
+            }
+        ],
+        "Z": [
+            {
+                "id": 3, "name": "Charlie", 
+            }
+        ]
+    },
+    "B": {
+        "Y": [
+            {
+                "id": 2, "name": "Bob", 
+            }
+        ],
+        "X": [
+            {
+                "id": 4, "name": "David", 
+            }
+        ]
+    }
+}
+
